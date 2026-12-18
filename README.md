@@ -1,3 +1,5 @@
+Note: This repo is a clone of https://github.com/mormannlab/SUMMER/tree/v1.2.0 and includes new scripts for pulling movie frame label and electrophysiological data relevant to a biostatistics class project at the University of Memphis.
+
 # SUMMER
 ## Single Unit activity during a Movie in the human Medial Temporal lobe via Electrophysiological Recordings
 
